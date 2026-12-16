@@ -1,4 +1,4 @@
-# BSc SE - Advanced Programming
+# BSc SE - Advanced Programming.
 
 Java programming exercises and practical implementations for my BSc (Hons) Software Engineering degree.
 
